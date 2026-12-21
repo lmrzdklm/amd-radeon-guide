@@ -1,0 +1,12 @@
+# 杂项
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# 不要提交任何密钥/凭据/个人数据
+*.pem
+*.key
+.env
+*.env
+config.json
